@@ -1,0 +1,18 @@
+p{
+    background-color: pink;
+    color:black;
+    font-size: 25px;
+    font-style: italic;
+}
+#a{
+    text-align: right;
+}
+h2{
+    background-color: antiquewhite;
+    color: blueviolet;
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 50px;
+    font-style: italic;
+
+}

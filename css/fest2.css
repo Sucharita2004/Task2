@@ -1,0 +1,18 @@
+p{
+    background-color: bisque;
+    color:black;
+    font-size: 25px;
+    font-style: italic;
+     text-transform:capitalize;
+    text-shadow: 4px 5px 3px black;
+}
+#a{
+    text-align: right;
+}
+h2{
+    background-color: antiquewhite;
+    color: brown;
+    text-align: center;
+    font-size: 50px;
+    font-style: italic;
+}

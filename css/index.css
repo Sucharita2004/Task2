@@ -1,0 +1,13 @@
+body{
+    background-color: cornflowerblue;
+}
+h2{
+    background-color: bisque;
+    color: brown;
+    font-size: 40px;
+}
+li{
+    color: greenyellow;
+    font-size: 30px;
+    font-style: italic;
+}
